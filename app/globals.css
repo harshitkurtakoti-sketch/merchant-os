@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xs: 24rem;
+  --font-display: var(--font-fraunces), "Fraunces", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", monospace;
+  
+  --color-ink: #0B2A20;
+  --color-ink-deep: #071D16;
+  --color-ink-surface: #0F3327;
+  --color-ink-border: #1B4537;
+  
+  --color-paper: #FAFAF7;
+  --color-paper-card: #FFFFFF;
+  --color-paper-subtle: #F3F3ED;
+  --color-paper-border: #E8E5DD;
+  --color-paper-border-strong: #DCD8CD;
+  
+  --color-emerald-accent: #059669;
+  --color-emerald-light: #10B981;
+  --color-emerald-subtle: #ECFDF5;
+  --color-emerald-border: #A7F3D0;
+  
+  --color-ledger-brass: #C9922E;
+  --color-ledger-gold: #D4A017;
+  --color-ledger-subtle: #FEF9EE;
+  --color-ledger-border: #F7E5B5;
+  
+  --color-danger: #DC2626;
+  --color-danger-subtle: #FEF2F2;
+  --color-danger-border: #FECACA;
+}
+
+:root {
+  --background: #FAFAF7;
+  --foreground: #13221C;
+  --font-tabular: tabular-nums;
+}
+
+html {
+  overflow-x: clip;
+  background-color: #FAFAF7;
+  color: #13221C;
+}
+
+body {
+  background-color: #FAFAF7;
+  color: #13221C;
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), "Fraunces", Georgia, serif;
+}
+
+.font-numeral {
+  font-family: var(--font-mono), "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Khata & Ledger Cards */
+.khata-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E5DD;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(11, 42, 32, 0.04), 0 1px 2px rgba(11, 42, 32, 0.02);
+}
+
+.khata-card-interactive {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E5DD;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(11, 42, 32, 0.04);
+  transition: all 0.2s ease;
+}
+
+.khata-card-interactive:hover {
+  border-color: #059669;
+  box-shadow: 0 4px 12px rgba(11, 42, 32, 0.08);
+  transform: translateY(-1px);
+}
+
+.ledger-metric-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E5DD;
+  border-top: 3px solid #059669;
+  border-radius: 1rem;
+  box-shadow: 0 2px 6px rgba(11, 42, 32, 0.04);
+}
+
+.ledger-brass-card {
+  background-color: #FFFFFF;
+  border: 1px solid #F7E5B5;
+  border-top: 3px solid #C9922E;
+  border-radius: 1rem;
+  box-shadow: 0 2px 6px rgba(201, 146, 46, 0.06);
+}
+
+.ink-panel {
+  background-color: #0B2A20;
+  color: #FAFAF7;
+  border: 1px solid #1B4537;
+  border-radius: 1.25rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAFAF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DCD8CD;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
+
+input[type="range"] {
+  min-height: 38px;
+  touch-action: pan-y;
+  accent-color: #059669;
+}
+
+@media (max-width: 767px) {
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}

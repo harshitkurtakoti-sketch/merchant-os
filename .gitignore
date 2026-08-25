@@ -1,0 +1,69 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc & security
+.DS_Store
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment files & secret keys (prevent pushing to git)
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+*.env
+*.env.*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Python virtual environment
+ai_service/venv/
+ai_service/__pycache__/
+ai_service/*.pyc
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Large model weights (too big for git — download/copy manually)
+models/merchant-os-lora/adapter_model.safetensors
+models/merchant-os-lora/training_args.bin
+
+# HuggingFace cache
+.cache/
+
